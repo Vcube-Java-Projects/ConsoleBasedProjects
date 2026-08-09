@@ -124,13 +124,10 @@ public class TransactionService {
     	    portfolioRepo.save(portfolio);
     	}
 
-    	// ❌ OLD
-    	// BigDecimal sellMoney = portfolio.getAveragePrice();
 
-    	// ✅ FIX
     	BigDecimal sellMoney = sellPrice;
 
-    	// 4. Transaction
+    	//  setting Transaction
     	Transaction transaction = new Transaction();
     	transaction.setUser(user);
     	transaction.setStock(portfolio.getStock());
@@ -139,7 +136,6 @@ public class TransactionService {
     	transaction.setTransactionType(TransactionType.SELL);
     	transaction.setTransactionDate(LocalDateTime.now());
 
-    	// ⭐ ADD THIS LINE (only addition)
     	transaction.setProfitOrLoss(profitOrLoss);
 
     	transactionRepo.save(transaction);

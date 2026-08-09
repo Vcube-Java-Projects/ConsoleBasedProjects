@@ -24,5 +24,4 @@ public class User {
 	private BigDecimal walletBalance;
 	private String role;
 
-	// getters & setters
 }

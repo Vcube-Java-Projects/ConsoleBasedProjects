@@ -22,6 +22,5 @@ public class Stock {
     private String stockSymbol;
     private BigDecimal currentPrice;
 
-    // getters & setters
 }
 

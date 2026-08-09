@@ -52,7 +52,6 @@ public class TradingService {
 	            .findByUserAndStock(user, stock)
 	            .orElse(new Portfolio());
 
-	    // ✅ EXTRA SAFETY CODE (ADDED)
 	    if (portfolio.getQuantity() == null) {
 	        portfolio.setQuantity(0);
 	    }

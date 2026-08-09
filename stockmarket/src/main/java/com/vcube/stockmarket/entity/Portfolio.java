@@ -37,5 +37,4 @@ public class Portfolio {
 	private BigDecimal totalValue;
 
 
-	// getters & setters
 }
